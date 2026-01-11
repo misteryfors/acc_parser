@@ -1,0 +1,33 @@
+{
+  "COMMON_PAGINATION": {
+    "enabled": true,
+    "paramName": "page",
+    "startPage": 1,
+    "maxPages": 2,
+    "stopOnEmpty": true,
+    "saveEveryPages": 2
+  },
+  "gameboost": {
+    "maxPages":10
+  },
+  "eldorado": {
+    "maxPages":9,
+    "enabled": false
+  },
+  "playerauctions": {
+    "maxPages":8,
+    "paramName": "PageIndex"
+  },
+  "skycoach": {
+    "maxPages":7
+  },
+  "g2g": {
+    "maxPages":6
+  },
+  "u7buy": {
+    "maxPages":5
+  },
+  "igv": {
+    "maxPages":4
+  }
+}

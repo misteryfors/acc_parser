@@ -1,0 +1,12 @@
+{
+  "component": "main/accounts/shop/index/page",
+  "props": {
+    "errors": {},
+    "notification": null,
+    "recently_viewed": []
+  },
+  "url": "/fortnite/accounts?s=s",
+  "version": "3df20cadddcb1d19c1c1acddc1335ef3",
+  "clearHistory": false,
+  "encryptHistory": false
+}
